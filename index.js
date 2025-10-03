@@ -13,7 +13,7 @@ let array1 = [2, 5, 8, 10];
 
 console.log("Array:", array1);
 console.log("Sum:", sumArray(array1));
-
+console.log("-----------------------");
 
 // counting the odd and even numbers in an array
 function countOddEven(arr) {
@@ -65,4 +65,4 @@ let text1 = "hello world";
 
 console.log("Original:", text1);
 console.log("Result:", capitalizeWords(text1));
-
+console.log("-----------------------");
